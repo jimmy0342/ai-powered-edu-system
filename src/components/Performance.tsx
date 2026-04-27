@@ -122,7 +122,7 @@ export default function Performance() {
             <Card className="bg-card/80 backdrop-blur-sm border shadow-card">
               <CardHeader>
                 <CardTitle>Subject-wise Performance</CardTitle>
-                <CardDescription>Current semester marks</CardDescription>
+                <CardDescription>Current marks</CardDescription>
               </CardHeader>
               <CardContent>
                 <ResponsiveContainer width="100%" height={240}>

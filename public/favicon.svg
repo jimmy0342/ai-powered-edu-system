@@ -1,33 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <!-- Matches the app's blue→purple gradient vibe -->
+    <linearGradient id="g" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
   <!-- Background -->
-  <rect width="32" height="32" fill="#3b82f6" rx="6"/>
-  
-  <!-- Graduation Cap -->
-  <g transform="translate(8, 6)">
-    <!-- Cap Base -->
-    <path d="M0 6 L16 6 L14 9 L2 9 Z" fill="#ffffff" stroke="#1e40af" stroke-width="0.5"/>
-    
-    <!-- Cap Top -->
-    <path d="M2 9 L14 9 L16 12 L0 12 Z" fill="#1e40af" stroke="#1e3a8a" stroke-width="0.5"/>
-    
-    <!-- Tassel -->
-    <circle cx="8" cy="6" r="1" fill="#fbbf24"/>
-    <path d="M8 5.5 L8 3" stroke="#fbbf24" stroke-width="0.5" stroke-linecap="round"/>
-    <path d="M8 3 L6.5 1.5" stroke="#fbbf24" stroke-width="0.4" stroke-linecap="round"/>
-    <path d="M8 3 L9.5 1.5" stroke="#fbbf24" stroke-width="0.4" stroke-linecap="round"/>
-  </g>
-  
-  <!-- Book -->
-  <g transform="translate(20, 12)">
-    <!-- Book Cover -->
-    <rect x="0" y="0" width="8" height="10" rx="1" fill="#10b981" stroke="#059669" stroke-width="0.3"/>
-    
-    <!-- Book Pages -->
-    <rect x="0.5" y="0.5" width="7" height="9" rx="0.5" fill="#ffffff"/>
-    
-    <!-- Book Title Lines -->
-    <rect x="1.5" y="2" width="5" height="0.3" rx="0.15" fill="#10b981"/>
-    <rect x="1.5" y="3" width="3" height="0.3" rx="0.15" fill="#10b981"/>
-    <rect x="1.5" y="4" width="4" height="0.3" rx="0.15" fill="#10b981"/>
+  <rect width="32" height="32" rx="8" fill="url(#g)"/>
+
+  <!-- Simple "Edu" mark (cap + book) in white -->
+  <g fill="#fff" opacity="0.98">
+    <!-- Cap -->
+    <path d="M16 7.2 6.8 11.2 16 15.2l9.2-4L16 7.2Z"/>
+    <path d="M9.4 12.7v3.6c0 .3.2.6.5.7 1.6.8 3.7 1.4 6.1 1.4s4.5-.6 6.1-1.4c.3-.1.5-.4.5-.7v-3.6l-6.6 2.8-6.6-2.8Z" opacity="0.92"/>
+
+    <!-- Book -->
+    <path d="M10 20.2c0-1 1-1.8 2.1-1.8H22c.6 0 1 .4 1 1v6c0 .6-.4 1-1 1h-9.9c-1.1 0-2.1-.8-2.1-1.8v-4.4Z" opacity="0.92"/>
+    <path d="M12 20.3h9v5.1h-9c-.5 0-1-.4-1-1v-3.1c0-.6.5-1 1-1Z" opacity="0.85"/>
   </g>
 </svg>

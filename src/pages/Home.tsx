@@ -6,56 +6,55 @@ import {
   ArrowRight,
   BookOpen,
   Users,
-  Shield,
-  MessageSquare
+  Shield
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const panels = [
   {
     title: "Student Panel",
-    description: "Access your academic profile, performance, timetable, notes, and AI study assistant",
+    description: "Access your academic profile, performance, timetable, and notes",
     icon: User,
     href: "/",
     color: "text-blue-600",
     bgColor: "bg-blue-50",
-    features: ["Profile Management", "Academic Performance", "Study Materials", "AI Chat Assistant"]
+    features: ["Profile Management", "Academic Performance", "Study Materials"]
   },
   {
     title: "Math Teacher Panel",
-    description: "Update class timetable and lesson details through AI chat interface",
+    description: "Update class timetable and lesson details",
     icon: Calculator,
     href: "/math-teacher",
     color: "text-green-600",
     bgColor: "bg-green-50",
-    features: ["Timetable Updates", "Lesson Planning", "AI Chat Interface", "Quick Updates"]
+    features: ["Timetable Updates", "Lesson Planning", "Quick Updates"]
   },
   {
     title: "Subject Teacher Panel",
-    description: "AI chat assistant identical to student AI chat",
+    description: "View and respond to student messages",
     icon: BookOpen,
     href: "/subject-teacher",
     color: "text-purple-600",
     bgColor: "bg-purple-50",
-    features: ["AI Chat Assistant"]
+    features: ["Student Messages"]
   },
   {
     title: "Class Teacher Panel",
-    description: "AI chat assistant identical to student AI chat",
+    description: "View and respond to student messages",
     icon: Users,
     href: "/class-teacher",
     color: "text-rose-600",
     bgColor: "bg-rose-50",
-    features: ["AI Chat Assistant"]
+    features: ["Student Messages"]
   },
   {
     title: "Admin Panel",
-    description: "AI chat assistant identical to student AI chat",
+    description: "Manage and respond to student messages",
     icon: Shield,
     href: "/admin",
     color: "text-emerald-600",
     bgColor: "bg-emerald-50",
-    features: ["AI Chat Assistant"]
+    features: ["Student Messages"]
   }
 ];
 
@@ -117,28 +116,6 @@ export default function Home() {
             </Card>
           ))}
         </div>
-
-                                                                             {/* AI Chat Info Dashboard */}
-                     <div className="text-center mt-12 pt-8 border-t">
-                       <div className="mb-6">
-                         <h2 className="text-2xl font-bold text-primary mb-4">AI Chat Info Dashboard</h2>
-                         <p className="text-muted-foreground mb-4">
-                           Track and monitor daily AI chat interactions across all user types
-                         </p>
-                         <Button asChild size="lg" className="bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-600/90">
-                           <Link to="/ai-chat-info">
-                             <MessageSquare className="h-5 w-5 mr-2" />
-                             View AI Chat Tracker
-                           </Link>
-                         </Button>
-                       </div>
-                       
-                       <div className="border-t pt-8">
-                         <p className="text-muted-foreground">
-                           Each panel is equipped with AI-powered features to enhance your educational experience and productivity.
-                         </p>
-                       </div>
-                     </div>
       </div>
     </div>
   );

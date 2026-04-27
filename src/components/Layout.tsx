@@ -9,24 +9,19 @@ import {
   BookOpen, 
   Trophy,
   CalendarCheck,
-  CreditCard,
-  Brain,
   Menu,
   X,
-  Bell,
-  MessageSquare
+  Bell
 } from "lucide-react";
 
 const navigation = [
   { name: "Profile", href: "/profile", icon: User },
   { name: "About School", href: "/about", icon: GraduationCap },
-  { name: "Performance", href: "/performance", icon: BarChart3 },
   { name: "Timetable", href: "/timetable", icon: Calendar },
+  { name: "Attendance", href: "/attendance", icon: CalendarCheck },
   { name: "Notes", href: "/notes", icon: BookOpen },
   { name: "Results", href: "/results", icon: Trophy },
-  { name: "Attendance", href: "/attendance", icon: CalendarCheck },
-  { name: "Fee Collection", href: "/fee-collection", icon: CreditCard },
-  { name: "AI Chat", href: "/ai-chat", icon: Brain },
+  { name: "Performance", href: "/performance", icon: BarChart3 },
   { name: "Notifications", href: "/notifications", icon: Bell },
 ];
 

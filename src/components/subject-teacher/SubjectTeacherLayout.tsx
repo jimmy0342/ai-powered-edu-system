@@ -2,15 +2,12 @@ import { useState } from "react";
 import { Outlet, Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import {
-  Brain,
   Menu,
   X,
-  BookOpen,
   MessageSquare
 } from "lucide-react";
 
 const navigation = [
-  { name: "AI Chat Assistant", href: "/subject-teacher", icon: MessageSquare },
   { name: "Student Messages", href: "/subject-teacher/messages", icon: MessageSquare },
 ];
 
